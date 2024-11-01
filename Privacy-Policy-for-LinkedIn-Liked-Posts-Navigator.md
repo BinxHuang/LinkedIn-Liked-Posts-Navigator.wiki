@@ -1,5 +1,3 @@
-# Privacy Policy for LinkedIn Liked Posts Navigator
-
 ## Introduction
 LinkedIn Liked Posts Navigator is a browser extension designed to help users navigate through their liked posts on LinkedIn. We take your privacy seriously and want to be transparent about what information we collect and how we use it.
 
